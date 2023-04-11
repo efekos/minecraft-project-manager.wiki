@@ -1,4 +1,4 @@
 # MCM Wiki
 
 Current contents:
-* mconfig.json
+* [MConfig](https://github.com/efe124/minecraft-project-manager/wiki/MConfig)
